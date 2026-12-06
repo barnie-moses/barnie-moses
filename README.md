@@ -80,11 +80,3 @@ Building intelligent systems through agentic AI, advanced AI workflows, and mach
 | **[Spartan Autonomous Robotics](https://msusar.org/)** | Robotics engineering and multidisciplinary technical leadership. |
 
 Explore my work at [mosesbarnie.me](https://mosesbarnie.me).
-
-## GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=barnie-moses&show_icons=true&theme=transparent&title_color=438b70&icon_color=438b70&hide_border=true&include_all_commits=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=barnie-moses&layout=compact&theme=transparent&title_color=438b70&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=barnie-moses&theme=transparent&hide_border=true&ring=438b70&fire=438b70&currStreakLabel=438b70)
